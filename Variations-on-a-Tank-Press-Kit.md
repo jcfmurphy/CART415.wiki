@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/dAl9PKz.png)
 
 # Distribution
-Download the game from [itch.io](https://jcfmurphy.itch.io/variations-on-a-tank) or from these links:
+The game is available on [itch.io](https://jcfmurphy.itch.io/variations-on-a-tank), or can be downloaded directly from these links:
 * [Windows](https://github.com/jcfmurphy/CART415/releases/download/Final/Variations.on.a.Tank.-.Windows.zip)
 * [Mac](https://github.com/jcfmurphy/CART415/releases/download/Final/Variations.on.a.Tank.-.Mac.zip)
 
