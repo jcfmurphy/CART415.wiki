@@ -1,1 +1,1 @@
-# _Variations on a Tank_ - Press Kit
+![](https://i.imgur.com/dAl9PKz.png)
