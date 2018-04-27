@@ -54,19 +54,14 @@ Your tank has been flattened in this single-player game where you drive on the s
 * [Gameplay Video](https://www.youtube.com/watch?v=mYswIdhvxc4)
 
 # Screenshots
-### Hide in the Darkness
 ![](https://i.imgur.com/8DGbkml.png)
 ![](https://i.imgur.com/Af8CABB.png)
 ![](https://i.imgur.com/CmgvOMS.png)
 ![](https://i.imgur.com/6hfsUi9.png)
-
-### Tanks Miserables
 ![](https://i.imgur.com/Vmf2UFP.jpg)
 ![](https://i.imgur.com/JYQ5Xx2.jpg)
 ![](https://i.imgur.com/emtLVxg.jpg)
 ![](https://i.imgur.com/NoKChi2.jpg)
-
-### Tanks 2D!
 ![](https://i.imgur.com/ZZmooAr.jpg)
 ![](https://i.imgur.com/jlvGC5U.jpg)
 ![](https://i.imgur.com/OAZtnW1.jpg)
