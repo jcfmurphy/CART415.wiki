@@ -39,16 +39,19 @@ Your tank has been flattened in this single-player game where you drive on the s
 * Two-player combat
 * Real-time lighting and shadows
 * Aesthetic influenced by German Expressionism
+* The deep-seated knowledge that we are all prey to death, and darkness will not hide us
 
 ### Tanks Miserables
 * Single-player combat
 * The player takes damage based on the volume of the enemies' song
 * Rousing soundtrack from _Les Miserables_
+* The feeling of unjustly fighting for survival against a just enemy
 
 ### Tanks 2D!
 * Single-player combat
-* Dizzying navigation on a space-cube
 * Challenging gameplay
+* Dizzying navigation on a space-cube
+* Nobody had thrown up, yet
 
 # Video
 * [Gameplay Video](https://www.youtube.com/watch?v=mYswIdhvxc4)
