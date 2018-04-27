@@ -73,10 +73,10 @@ Your tank has been flattened in this single-player game where you drive on the s
 ![](https://i.imgur.com/hEHAiGW.jpg)
 
 # History
-I developed this collection for a student project in game design, working under Pippin Barr in the Computation Arts program at Concordia University. I developed them in Unity as modifications of a popular TANKS! game tutorial.
+I developed this collection for a student project in game design, working under Pippin Barr in the Computation Arts program at Concordia University. The games were developed in Unity as modifications of a popular game tutorial called _TANKS!_.
 
 ### Hide in the Darkness
-This prototype was focused on modifying the very functional lighting and camera movement of the original TANKS! game. My aesthetic inspiration came from German Expressionism, particularly the use of chiaroscuro lighting and skewed geometry. The gameplay was inspired by the film _Wait Until Dark_, in which a blind woman (Audrey Hepburn) hides in the darkness from a thug (Alan Arkin), but is nearly caught when a fridge light reveals her location. 
+This prototype was focused on modifying the very functional lighting and camera movement of the original _TANKS!_ game. My aesthetic inspiration came from German Expressionism, particularly the use of chiaroscuro lighting and skewed geometry. The gameplay was inspired by the film _Wait Until Dark_, in which a blind woman (Audrey Hepburn) hides in the darkness from a thug (Alan Arkin), but is nearly caught when a fridge light reveals her location. 
 
 ### Tanks Miserables
 This prototype was focused on making the game's audio more interesting and integral to the gameplay. My initial concept was to fight an enemy using a song, but my gameplay ideas for this concept were uninteresting. Eventually I realized that defending against a song was far more interesting. Inspired in part by Kenneth Anger's _Scorpio Rising_, I knew i wanted the game to center around a popular song with powerful associations. I eventually settled on the song "Do You Hear the People Sing?" from _Les Miserables_, as its associations with the French revolution provided a compelling setting and gameplay. Casting the player as the tyrant king fighting against nonviolent revolutionaries adds a nice ambivalence to the game, as the player is tasked with violently stamping out an inspiring and uplifting song. The player loses to a rousing chorus, but wins in silence.
