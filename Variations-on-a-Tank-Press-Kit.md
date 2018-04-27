@@ -14,7 +14,7 @@ The game is available on [itch.io](https://jcfmurphy.itch.io/variations-on-a-tan
 * **Languages:** English
 
 # Description
-Variations on a Tank is a collection of three tank shooter prototypes built as iterations on Unity's popular TANKS! game tutorial. The collection also includes the original TANKS! game for reference.
+_Variations on a Tank_ is a collection of three tank shooter prototypes built as iterations on Unity's popular _TANKS!_ game tutorial. The collection also includes the original _TANKS!_ game for reference.
 
 ### Hide in the Darkness
 
