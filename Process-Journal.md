@@ -243,18 +243,18 @@ As to actual gameplay changes, I used a particle system to create a Tesla coil i
 * Reduced shell damage
 * Increased radius around king tank in which citizen tanks will not spawn
 * Added a stone wall texture to the level walls
-* Made the level end when the player presses the enter key, rather than after a set time
-* Replaced turret on the citizen tank with a loudspeaker
+* Made the scene restart when the player presses the enter key, rather than after a set time after winning/losing
+* Replaced the turret on the citizen tank with a loudspeaker
 
 ### Tanks 2D!:
 * Created and added a starscape skybox, along with a second camera that captures the skybox in perspective (whereas the rest of the game is captured by an orthographic camera)
 * Made the view rotate back to the starting point between rounds to make the transition more fluid
-* Reduced damage taken by player tank to make the game easier
-* Added a "ghost tank" sprite that is left behind when a tank warps, but quickly fades away
+* Reduced damage taken by the player tank to make the game easier
+* Added a "ghost tank" sprite that is left behind and quickly fades away after a tank warps
 * Brightened the shell sprite to make it more visible
 * Adjusted text placement
-* Fixed a bug where the game music continued to play if the player returned from the game to the menu
+* Fixed a bug where the game music continued to play if the player returned to the menu
 
 ### Menu:
-* Created main menu with skybox from Tanks 2D!, a basic particle system, and ambient background audio
+* Created a main menu with the skybox from Tanks 2D!, a basic particle system, and ambient background audio
 * Added instructions screens for each game
