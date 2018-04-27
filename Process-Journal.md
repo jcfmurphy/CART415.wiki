@@ -224,3 +224,37 @@ I decided to rename "Out of the Darkness" to "Hide in the Darkness" to focus mor
 Most of the updates focused on getting some German Expressionist aesthetic into the level design. I made some irregular walls in Blender to replace the cubes, and adjusted the maze design so that everything looks a little bit skewed. The shadows are more interesting now, and closer to my initial vision. It would have been interesting to play with the floor angles, as well, but that would have really messed with the shooting. Perhaps that could be the basis for a future prototype. 
 
 As to actual gameplay changes, I used a particle system to create a Tesla coil in the center of the map. This was mostly for visual polish, but adding a permanent light source at the center of the maze makes that area more dangerous for the prey and more desirable for the predator. I also reduced the number of other lights that can exist on the map at one time from ten to six, which makes it much more difficult to light up all the edges of the map. Previously I found that the players just chased each other back and forth wherever throughout the map. I anticipate that adding this strategic imbalance between the center and edges of the map will incentivize more interesting gameplay patterns.
+
+## 2018-04-26 21:00- Final Changelog
+
+### Hide in the Darkness:
+* Replaced cube walls with skewed models from Blender
+* Adjusted the maze layout to make it look more skewed and irregular
+* Added a Tesla coil to the center of the maze using a particle system to simulate the electric arcs
+* Made the Tesla coil a permanent (but fluctuating) light source
+* Reduced the number of shell lights that can exist at once from ten to six
+* Removed the dust trails from the tanks
+* Fixed the UI management to properly display the game title at the beginning
+
+### Tanks Miserables!:
+* Replaced shot-charging arrow with a trajectory line and crosshairs for better legibility
+* Added furniture barricades to the level
+* Added lampposts and lighting that fluctuates based on Perlin noise to look more like flickering lamplight
+* Reduced shell damage
+* Increased radius around king tank in which citizen tanks will not spawn
+* Added a stone wall texture to the level walls
+* Made the level end when the player presses the enter key, rather than after a set time
+* Replaced turret on the citizen tank with a loudspeaker
+
+### Tanks 2D!:
+* Created and added a starscape skybox, along with a second camera that captures the skybox in perspective (whereas the rest of the game is captured by an orthographic camera)
+* Made the view rotate back to the starting point between rounds to make the transition more fluid
+* Reduced damage taken by player tank to make the game easier
+* Added a "ghost tank" sprite that is left behind when a tank warps, but quickly fades away
+* Brightened the shell sprite to make it more visible
+* Adjusted text placement
+* Fixed a bug where the game music continued to play if the player returned from the game to the menu
+
+### Menu:
+* Created main menu with skybox from Tanks 2D!, a basic particle system, and ambient background audio
+* Added instructions screens for each game
