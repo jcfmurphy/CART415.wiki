@@ -82,7 +82,7 @@ This prototype was focused on 3D objects and 3D space. The original TANKS! is a 
 # Additional Links
 * The developer's [process journal](https://github.com/jcfmurphy/CART415/wiki/Process-Journal)
 * The [code repository](https://github.com/jcfmurphy/CART415)
-* The original [TANKS! tutorial](https://unity3d.com/learn/tutorials/s/tanks-tutorial)
+* The original [_TANKS!_ tutorial](https://unity3d.com/learn/tutorials/s/tanks-tutorial)
 * Inspirational [references](https://github.com/pippinbarr/cart415-2018/wiki/Lights%2C-Camera-References) for _Hide in the Darkness_ (refer to the section labeled "Joshua Murphy's Lights, Camera References")
 * Inspirational [references](https://github.com/pippinbarr/cart415-2018/wiki/Sound-References) for _Tanks Miserables!_ (refer to the section labeled "Joshua's Sound References")
 * Inspirational [references](https://github.com/pippinbarr/cart415-2018/wiki/3D-Objects-References) for _Tanks 2D!_ (refer to the section labeled "Joshua Murphy's 3D Objects References")
