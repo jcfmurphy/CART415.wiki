@@ -92,24 +92,34 @@ Joshua Murphy is a recent graduate of Concordia University, finishing his studie
 # Credits
 ### Out of the Darkness:
 **Background music**
+
 Raille. "Four 444." 2016. FreeSound, https://freesound.org/people/Raille/sounds/353989/ .
+
 **Tesla Coil Audio**
+
 follytowers. "Big Tesla coil sound cut." FreeSound, https://freesound.org/people/follytowers/sounds/362975/ .
 
 ### Tanks Miserables!:
 **Stone Wall Texture**
+
 A dog's life software. "18 High Resolution Wall Textures." Unity Asset Store.
+
 **Wood Furniture**
+
 Lef. "Free Furniture Set." Unity Asset Store.
 
 ### Tanks 2D!:
 **Background music**
+
 Oingo Boingo. "Dead Man's Party." 2016. https://archive.org/details/02.DeadMansParty_201503/02.+Dead+Man's+Party.mp3 .
 
 ### Menu:
 **Background music**
+
 digitalvalues. "82bpm-spacescape." 2013. FreeSound, https://freesound.org/people/digitalvalues/sounds/180750/ .
+
 **Button sound effect**
+
 https://www.zapsplat.com
 
 
